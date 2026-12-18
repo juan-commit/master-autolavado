@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es-NI">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Master Autolavado | Masaya</title><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="elegante.css"></head><body><div id="toast-container" aria-live="polite"></div>
+<header><nav class="wrap nav" aria-label="Menú principal"><a href="#inicio" class="brand"><img src="./assets/icon.svg" alt="" width="57" height="52"><span class="master-wordmark"><small>Autolavado</small><strong>Master</strong></span></a><div class="navlinks"><a href="#servicios">Servicios</a><a href="#combos">Paquetes</a><a href="#ubicacion">Ubicación</a></div><a class="button primary" href="#reserva">Reservar</a></nav></header>
+<main id="inicio">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-images" aria-hidden="true">
+    <img src="./assets/hero-onix.webp" alt="" class="active" fetchpriority="high">
+    <img src="./assets/hero-granate.webp" alt="" fetchpriority="low">
+    <img src="./assets/hero-grafito.webp" alt="" fetchpriority="low">
+  </div>
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="eyebrow">Master Autolavado · Masaya</p>
+      <h1 id="hero-title">Simplemente<br><span>limpio.</span></h1>
+      <p class="lead">Lavado exterior y limpieza de cabina para tu vehículo.</p>
+      <div class="actions">
+        <a class="button primary" href="#reserva">Solicitá una cita</a>
+        <a class="button secondary" href="#combos">Ver paquetes</a>
+      </div>
+      <ul class="hero-facts" aria-label="Datos del negocio">
+        <li>Demo local</li><li>Servicios y precios de ejemplo</li></ul>
+    </div>
+    <a href="#interior" class="hero-card">
+      <span class="hero-oil-icon"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c-2.5 3.7-6 7-6 11a6 6 0 0 0 12 0c0-4-3.5-7.3-6-11Z"/><path d="M9.2 14.5a2.8 2.8 0 0 0 2.8 2.8"/></svg></span>
+      <span class="hero-card-copy"><strong>Limpieza interior</strong><small>Descubrí el cuidado de la cabina</small></span>
+      
+    </a>
+    <small class="hero-image-note">Fotografía ilustrativa</small>
+  </div>
+</section>
+<section class="wrap section split" id="promociones"><div><p class="eyebrow">Promoción de ejemplo</p><h2>De lunes a jueves</h2><p>Lavado exterior por C$ 130. Oferta ilustrativa sin vigencia comercial.</p><a class="button secondary" href="#combos">Ver paquetes</a></div><img src="assets/hero-enjuague.webp" alt="Enjuague a presión ilustrativo"></section>
+<section class="wrap section" id="servicios"><p class="eyebrow">Servicios · Imágenes ilustrativas</p><h2>El cuidado de tu vehículo</h2><div class="filters"><button aria-pressed="true">Todos</button><button aria-pressed="false">Exterior</button><button aria-pressed="false">Interior</button></div><div class="tiles"><article id="exterior"><img src="assets/nivel-exterior.webp" alt=""><h3>Lavado exterior</h3><p>Espuma, limpieza de aros y secado a mano.</p></article><article id="interior"><img src="assets/nivel-interior.webp" alt=""><h3>Limpieza interior</h3><p>Aspirado de asientos, tablero y alfombras.</p></article><article id="pulido"><img src="assets/nivel-pulido.webp" alt=""><h3>Pulido</h3><p>Acabado y brillo para la carrocería.</p></article></div></section>
+<section class="wrap section" id="combos"><p class="eyebrow">Precios y tiempos de ejemplo</p><h2>Elegí tu paquete</h2><div class="tiles duo"><article><h3>Lavado exterior</h3><p>C$ 150 · 30 minutos</p><a class="button primary" href="#reserva" data-package="exterior">Reservar este paquete</a></article><article><h3>Limpieza profunda interior</h3><p>C$ 350 · 60 minutos</p><a class="button primary" href="#reserva" data-package="interior">Reservar este paquete</a></article></div></section><section id="ubicacion" class="wrap section booking-layout location">
+<div class="location-info"><h2>Ubicación</h2><p id="business-address">Masaya, Nicaragua</p><div class="datos"><b>Horarios publicados</b><p>Lunes a sábado de 7 a. m. a 6 p. m. Los directorios difieren sobre el cierre del domingo.</p><b>Teléfonos por confirmar</b><p>Cybo · 8998 6683<br>Autos1000 · 2522 2473</p><a href="https://www.google.com/maps/search/Masaya+Nicaragua" target="_blank" rel="noopener">Ver Masaya en Google Maps</a></div>
+<a class="outline" data-contact="directions" target="_blank" rel="noopener noreferrer" hidden>Cómo llegar</a></div>
+<iframe class="location-map" id="business-map" title="Mapa de referencia de la ciudad" loading="lazy" hidden></iframe>
+</section>
+
+<section class="wrap section booking-card" id="reserva">
+      <h2>Solicitá tu reserva</h2>
+      <p>Usá datos ficticios. La solicitud se guarda solo en este navegador.</p><form id="reservation">
+        <label>Paquete de ejemplo<select name="package" required>
+          <option value="">Elegí un paquete</option>
+          <option value="exterior">Lavado exterior · C$ 150</option>
+          <option value="interior">Limpieza profunda interior · C$ 350</option>
+        </select></label>
+        <div class="form-grid">
+          <label>Fecha preferida<input type="date" name="date" required></label>
+          <label>Hora preferida<input type="time" name="time" required></label>
+        </div>
+        <label>Nombre ficticio<input name="name" required maxlength="70"></label>
+        <div class="form-grid">
+          <label>Placa ficticia<input name="plate" required maxlength="16" placeholder="DEMO123"></label>
+          <label>Teléfono de prueba (opcional)<input name="phone" type="tel" maxlength="20" placeholder="0000 0001"></label>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent">Acepto recordatorios de retorno para esta prueba</label>
+        <div class="actions"><button class="button primary">Solicitar reserva</button><button class="outline" type="button" id="fill-example">Cargar ejemplo</button></div>
+      </form>
+      <p id="reservation-status" role="status"></p>
+    </section>
+    </main>
+<footer class="master-foot"><div class="wrap">
+<div class="foot-main">
+<div><a class="foot-brand" href="#inicio" aria-label="Master Autolavado, inicio"><img src="assets/icon.svg" width="46" height="48" alt=""><span>Autolavado<b>MASTER</b></span></a><p>Simplemente limpio.</p></div>
+<nav aria-label="Explorá la página"><strong>Explorá</strong><a href="#servicios">Servicios</a><a href="#promociones">Promociones</a></nav>
+<nav aria-label="Planificá tu visita"><strong>Tu visita</strong><a href="#combos">Paquetes</a><a href="#reserva">Solicitar reserva</a></nav>
+<div><strong>Ubicación</strong><a href="#ubicacion"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Masaya, Nicaragua</a><a href="#ubicacion">Horarios y teléfonos</a></div>
+</div>
+<div class="foot-base"><small>© 2026 Master Autolavado <span>· Demo con marca provisional</span></small><a href="demo.html"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>Administración</a></div>
+</div></footer><script src="contact.js"></script><script src="reserva.js"></script><script src="elegante.js"></script></body></html>

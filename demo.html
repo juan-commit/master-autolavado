@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es-NI">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="assets/icon.svg"><title>Administración · Master Autolavado</title>
+<link rel="stylesheet" href="pulso.css">
+<link rel="stylesheet" href="moderno.css">
+<link rel="stylesheet" href="reservas.css">
+<link rel="stylesheet" href="marca-moderna.css">
+<body>
+<header class="site-header"><nav class="wrap nav" aria-label="Navegación">
+  <a href="./index.html" class="wordmark"><img src="assets/master.svg" width="136" height="44" alt="Master Autolavado"></a>
+  </nav></header><main class="wrap section"><section class="booking-card" id="agenda">
+      <h2>Agenda del negocio</h2>
+      <form id="enter"><label>Usuario<input id="user" autocomplete="username" required></label><label>Contraseña<input id="pass" type="password" autocomplete="current-password" required></label><div class="actions"><button class="button">Ingresar</button><button type="button" class="outline" id="auto">Autorrellenar demo</button></div><p id="error" role="alert"></p><small>Acceso simulado · Solo datos ficticios</small></form>
+      <div id="admin" hidden>
+        <div class="panel-toolbar"><p>Sesión de demostración</p><button id="exit" class="outline" type="button">Salir</button></div>
+        <button type="button" id="sample" class="outline">Cargar reserva de ejemplo</button><p>Elegí una plantilla para revisar el mensaje antes de abrir WhatsApp.</p><ul class="demo-list" id="appointments"></ul>
+        <p id="agenda-status" role="status"></p>
+      </div>
+    </section>
+  <div id="follow-up" class="client-grid follow-up" hidden>
+    <section class="booking-card" id="historial">
+      <h2>Historial de visitas</h2>
+      <form id="search"><label>Placa o teléfono ficticio<input name="query" placeholder="DEMO123" required></label><button class="outline">Buscar historial</button></form>
+      <p id="search-status" role="status"></p>
+      <ul id="history-results" class="demo-list"></ul>
+    </section>
+    <section class="booking-card" id="retorno">
+      <h2>Campaña de retorno</h2>
+      <p>Clientes de prueba con permiso de seguimiento, al menos 30 días desde su última visita y sin una cita activa.</p>
+      <ul class="demo-list" id="campaign"></ul>
+    </section>
+  </div>
+  <dialog id="preview" class="booking-card" aria-labelledby="preview-title">
+    <h2 id="preview-title"></h2>
+    <p id="preview-recipient"></p>
+    <div class="reminder-box"><pre id="message"></pre></div>
+    <p><a id="local-return" class="text-link" hidden>Probar el enlace de regreso</a></p>
+    <p>Previsualización con datos ficticios. Si abrís WhatsApp, el envío es manual.</p>
+    <div class="actions">
+      <a id="open-whatsapp" class="button" target="_blank" rel="noopener noreferrer"><img src="assets/whatsapp.svg" alt="" width="20" height="20"> Abrir en WhatsApp</a>
+      <form method="dialog"><button class="outline">Cerrar</button></form>
+    </div>
+  </dialog>
+</main>
+<script defer src="contact.js"></script><script defer src="demo.js"></script>
+</body>
+</html>
+
